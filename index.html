@@ -1,87 +1,226 @@
 <!doctype html>
-<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An interactive pottery collection concept for Create It Cheadle."><title>Pottery Pickup | Create It Cheadle concept</title>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An interactive pottery studio concept for Create It Cheadle."><title>Pottery Pickup | Create It Cheadle concept</title>
 <style>
 :root{color-scheme:light;--paper:#faf6ef;--white:#fffdf8;--ink:#252a22;--muted:#555b50;--pine:#263e35;--mint:#d8e7ce;--clay:#b94a33;--line:#ddd6c9;--peach:#f2d6c2}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b34d37;outline-offset:3px}button{border:1px solid var(--line);border-radius:9px;background:var(--white);color:var(--ink);padding:.65rem .95rem;font-weight:700}button.primary{background:var(--pine);color:white;border-color:var(--pine)}header,.wrap{max-width:1170px;margin:auto;padding-inline:clamp(18px,4vw,52px)}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:20px}.brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:-.04em;font-size:1.2rem}.brand i{width:30px;height:24px;background:var(--clay);border-radius:5px 5px 15px 15px;transform:rotate(-9deg);display:inline-block}.note,.caption{font-size:.875rem;color:var(--muted)}.hero{display:grid;grid-template-columns:1.25fr 1fr;background:var(--pine);color:white;border-radius:22px;overflow:hidden}.copy{padding:clamp(23px,5vw,58px)}.eyebrow{text-transform:uppercase;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--clay)}.hero .eyebrow{color:#f6c5a9}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.04;letter-spacing:-.05em}h1{font-size:clamp(2.8rem,6vw,5rem);margin:.6rem 0 1rem}h2{font-size:clamp(2rem,4vw,3.05rem)}h3{font-size:1.05rem;margin-bottom:.5rem}.hero p:last-child{max-width:38ch;color:#e5ebdf;font-size:1.07rem}.hero-art{background:radial-gradient(ellipse at center,#f6dec8,#e9b89d);display:grid;place-items:center;padding:24px;color:var(--ink);min-height:200px}.ticket{width:min(100%,265px);background:var(--white);box-shadow:0 18px 28px #633d2c30;border-radius:14px;padding:21px;transform:rotate(-5deg)}.ticket-top{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.85rem;font-weight:700}.stamp{background:var(--mint);color:var(--pine);padding:4px 9px;border-radius:999px;white-space:nowrap;font-size:.78rem;font-weight:750}.ticket strong{display:block;font:2.8rem Georgia,serif;letter-spacing:-.06em;margin:13px 0 3px}.ticket small{display:block;color:var(--muted);border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}.demo-title{display:flex;justify-content:space-between;align-items:end;gap:.8rem;flex-wrap:wrap;margin:32px 0 12px}.demo-title p{margin-top:6px}.views{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}.views button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}.card{border:1px solid var(--line);background:var(--white);border-radius:15px;padding:clamp(15px,3vw,26px);min-width:0}.card p+p{margin-top:7px}.spread{display:flex;justify-content:space-between;align-items:start;gap:10px;flex-wrap:wrap}.sub{margin:12px 0}.rows{list-style:none;padding:0;margin:14px 0}.rows li{border-top:1px solid var(--line);padding:9px 0}.rows li:last-child{border-bottom:1px solid var(--line)}label{font-weight:650}label input[type=checkbox]{margin-right:9px;accent-color:var(--pine);width:17px;height:17px;vertical-align:middle}.field{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:13px 0}input[type=text],select{width:100%;max-width:225px;padding:.55rem;border:1px solid #a9a294;border-radius:7px;background:white;color:var(--ink)}.message{border-left:3px solid var(--clay);background:#f8eee4;padding:12px 14px;margin-top:10px;border-radius:0 8px 8px 0}.status{min-height:24px;margin:10px 0;color:var(--pine);font-weight:700}.statebar{display:flex;gap:6px;flex-wrap:wrap;padding:0;list-style:none;margin:14px 0}.statebar li{border:1px solid var(--line);border-radius:20px;padding:4px 9px;font-size:.82rem}.statebar [aria-current=step]{background:var(--mint);border-color:#acc4a1}footer{margin:24px 0 35px;padding-top:13px;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem}[hidden]{display:none!important}@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.hero-art{min-height:150px}.ticket{transform:rotate(-3deg)}header{align-items:flex-start}header .note{text-align:right}.demo-title{margin-top:23px}}
+
+.hero .copy{padding:clamp(22px,4vw,42px)}.hero h1{font-size:clamp(2.65rem,5.1vw,4.3rem)}.hero-art{min-height:145px}.order-strip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-radius:9px;background:#f5eee1}.order-strip strong{color:var(--pine)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:15px}.stepper{display:flex;align-items:center;gap:6px}.stepper button{min-width:44px;min-height:44px;padding:4px 9px;font-size:1.15rem}.rows li.item{display:flex;justify-content:space-between;align-items:center;gap:12px}.summary{margin:12px 0 0}.summary div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line)}.summary dd{margin:0;text-align:right}.summary .total{font-weight:800}.split-note{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.notice{color:#8d3527;font-weight:700}.card h2{margin-bottom:10px}.views{margin-bottom:12px}.feedback{margin:0 0 10px;color:var(--pine);font-weight:700}.feedback:empty{margin:0}@media(max-width:720px){.hero-art{display:none}.views button{padding:.55rem .65rem}.order-strip{font-size:.9rem}}
 </style></head><body>
 <header><span class="brand"><i aria-hidden="true"></i> Pottery Pickup</span><span class="note">Independent concept for Create It Cheadle</span></header>
 <main class="wrap">
-<section class="hero"><div class="copy"><p class="eyebrow">Pottery collection demo</p><h1>From kiln<br>to collection.</h1><p>One reference follows each order. Customers get a message when their pottery is ready, and staff know exactly where to find it.</p></div><div class="hero-art" aria-hidden="true"><div class="ticket"><div class="ticket-top"><span>Collection ticket</span><span class="stamp">Ready</span></div><strong>C1842</strong><span>2 pieces · Shelf B3</span><small>Show your reference at the counter</small></div></div></section>
-<div class="demo-title"><div><h2>Try a sample order</h2><p class="caption">All details are fictional. Messages are simulated.</p></div><button id="reset" type="button">Reset demo</button></div>
-<nav class="views" aria-label="Demo view"><button type="button" data-view="staff" aria-pressed="true">Staff view</button><button type="button" data-view="customer" aria-pressed="false">Customer view</button></nav>
-<div id="demo"></div><p class="status" id="feedback" aria-live="polite"></p>
+<section class="hero">
+  <div class="copy"><p class="eyebrow">Pottery studio demo</p><h1>From booking<br>to collection.</h1><p>Book a painting session, add pottery from stock and record payment. The same order follows the pieces through firing and pickup.</p></div>
+  <div class="hero-art" aria-hidden="true"><div class="ticket"><div class="ticket-top"><span>Sample studio order</span><span class="stamp">One reference</span></div><strong>C1842</strong><span>Booking · Pieces · Payment</span><small>Follow the order through to collection</small></div></div>
+</section>
+<div class="demo-title"><div><h2>Try a sample visit</h2><p class="caption">Fictional data. Payments and messages are simulated.</p></div><button id="reset" type="button">Reset demo</button></div>
+<nav class="views" aria-label="Demo view">
+  <button type="button" data-view="bookings">Bookings</button>
+  <button type="button" data-view="stock">Stock</button>
+  <button type="button" data-view="payments">Payments</button>
+  <button type="button" data-view="collection">Collection</button>
+  <button type="button" data-view="customer">Customer view</button>
+</nav>
+<div id="order-strip"></div><p class="feedback" id="feedback" role="status"></p><div id="demo"></div>
 <footer>Concept by Nick Thompson · A proposed workflow for Create It Cheadle</footer>
 </main>
 <script>
-const sample = { reference: 'C1842', pieces: ['Striped mug', 'Star dish'] };
-const labels = ['Received', 'Ready', 'Collected'];
+const sample = { reference: 'C1842', name: 'Alex Carter', guests: 2, deposit: 1000 };
+const items = [
+  { name: 'Mug', price: 1600, stock: 12 },
+  { name: 'Star dish', price: 1200, stock: 6 },
+  { name: 'Small bowl', price: 1800, stock: 2 },
+];
+const sessions = [
+  { label: 'Saturday, 10:00', spaces: 6 },
+  { label: 'Saturday, 12:00', spaces: 4 },
+  { label: 'Saturday, 14:00', spaces: 2 },
+];
+const shelves = ['A2', 'B3', 'C1'];
+const stages = ['Received', 'Ready', 'Collected'];
 const demo = document.querySelector('#demo');
 const feedback = document.querySelector('#feedback');
+const money = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' });
 let state;
+
 function reset() {
-  state = { view: 'staff', source: 'In-store painting', intake: false, checked: [false, false], shelf: '', stage: 0, found: false };
+  state = { view: 'bookings', session: null, source: '', quantity: items.map(() => 0), payments: [], stage: -1, checked: [], shelf: '', found: false };
 }
-function staffView() {
-  if (!state.intake) return `<section class="card"><h3>Receive painted pottery</h3><p>Start when your team takes the pieces in for glazing and firing.</p><form id="intake"><div class="field"><label for="source">How it arrived</label><select id="source"><option>In-store painting</option><option>Returned take-home kit</option></select></div><p class="sub">Sample order <strong>${sample.reference}</strong> · Striped mug and star dish</p><button class="primary" type="submit">Receive 2 sample pieces</button></form></section>
-  <aside class="card"><h3>What to try</h3><p>Receive the order, check both pieces and choose a shelf. Then preview what the customer sees.</p></aside>`;
-  const readyControls = `<h3>Check and pack</h3><ul class="rows">${sample.pieces.map((piece, index) => `<li><label><input type="checkbox" data-piece="${index}" ${state.checked[index] ? 'checked' : ''}>${piece}</label></li>`).join('')}</ul>
-  <div class="field"><label for="shelf">Shelf</label><select id="shelf"><option value="">Choose a shelf</option>${['A2','B3','C1'].map(shelf => `<option ${shelf === state.shelf ? 'selected' : ''}>${shelf}</option>`).join('')}</select></div>
-  <button class="primary" id="ready" type="button" ${state.checked.every(Boolean) && state.shelf ? '' : 'disabled'}>Mark ready &amp; preview message</button>`;
-  return `<section class="card"><div class="spread"><h3>Order ${sample.reference}</h3><span class="stamp">${labels[state.stage]}</span></div><p class="caption">${state.source} · 2 pieces</p><div class="sub">${state.stage === 0 ? readyControls : `<p>Both pieces checked and packed${state.stage === 1 ? ' · Shelf ' + state.shelf : ''}.</p>`}</div></section>
-  <aside class="card"><h3>${state.stage === 0 ? 'Collection message' : 'Counter lookup'}</h3>${state.stage === 0 ? '<p>The preview appears when the order is ready.</p>' : state.stage === 2 ? '<p>This order has been collected.</p>' : `<form id="lookup"><label for="reference">Collection reference</label><div class="field"><input id="reference" type="text" placeholder="e.g. C1842" required spellcheck="false" autocomplete="off"><button type="submit">Find parcel</button></div></form>${state.found ? `<p class="sub"><strong>Shelf ${state.shelf}</strong> · 2 pieces</p><button class="primary" id="collect" type="button">Mark collected</button>` : ''}`}
-  ${state.stage > 0 ? `<div class="message"><strong>Simulated text</strong><p>${message()}</p></div>` : ''}</aside>`;
+
+const pounds = amount => money.format(amount / 100);
+const count = () => state.quantity.reduce((sum, quantity) => sum + quantity, 0);
+const total = () => items.reduce((sum, item, index) => sum + item.price * state.quantity[index], 0);
+const paid = () => state.payments.reduce((sum, payment) => sum + payment.amount, 0);
+const due = () => Math.max(0, total() - paid());
+const credit = () => Math.max(0, paid() - total());
+const pieces = () => items.flatMap((item, index) => Array.from({ length: state.quantity[index] }, () => item.name));
+const locked = () => state.stage >= 0 || state.payments.some(payment => payment.label === 'Balance');
+const ready = () => state.stage === 0 && state.checked.length > 0 && state.checked.every(Boolean) && shelves.includes(state.shelf);
+const go = (label, view) => `<button class="primary" type="button" data-go="${view}">${label}</button>`;
+const showsSession = () => state.source === 'In-store painting';
+const bookingLabel = () => showsSession() ? sessions[state.session].label + ' · 2 painters' : 'Returned take-home kit';
+const unitLabel = () => `${count()} ${count() === 1 ? 'piece' : 'pieces'}`;
+
+function orderItems() {
+  if (!count()) return '<p>No pottery added yet.</p>';
+  return `<ul class="rows">${items.map((item, index) => state.quantity[index] ? `<li class="item"><span>${state.quantity[index]} × ${item.name}</span><strong>${pounds(item.price * state.quantity[index])}</strong></li>` : '').join('')}</ul>`;
 }
-function message() {
-  return 'Your 2 pieces are ready to collect from Create It Cheadle. Show reference C1842 at the counter during opening hours.';
+
+function totals() {
+  return `<dl class="summary"><div><dt>Pottery total</dt><dd>${pounds(total())}</dd></div><div><dt>Paid</dt><dd>${pounds(paid())}</dd></div><div class="total"><dt>${credit() ? 'Deposit credit' : 'Balance due'}</dt><dd>${pounds(credit() || due())}</dd></div></dl>`;
 }
+
+function bookingsView() {
+  if (state.source) return `<section class="card"><div class="spread"><h3>${showsSession() ? 'Booking confirmed' : 'Kit return'}</h3><span class="stamp">${sample.reference}</span></div><p><strong>${sample.name}</strong></p><p>${bookingLabel()}</p><div class="actions">${go(count() ? 'View pottery and stock' : 'Add pottery from stock', 'stock')}</div></section>
+    <aside class="card"><h3>${showsSession() ? 'Session availability' : 'Collection order'}</h3>${showsSession() ? `<p>${sessions[state.session].spaces - sample.guests} spaces left in this sample session after this booking.</p>` : '<p>The kit was previously purchased. Its pieces are linked directly to collection.</p>'}</aside>`;
+  return `<section class="card"><h3>Book a painting session</h3><p><strong>${sample.name}</strong> · ${sample.guests} painters</p><form id="booking">
+    <div class="field"><label for="session">Session</label><select id="session">${sessions.map((session, index) => `<option value="${index}">${session.label} · ${session.spaces} spaces</option>`).join('')}</select></div>
+    <button class="primary" type="submit">Confirm sample booking</button></form></section>
+    <aside class="card"><h3>Deposit</h3><p>The sample booking has a ${pounds(sample.deposit)} deposit that goes towards the pottery total. You can record it under Payments.</p></aside>`;
+}
+
+function stockView() {
+  if (!state.source) return `<section class="card"><h3>Stock on hand</h3><ul class="rows">${items.map(item => `<li class="item"><span>${item.name}</span><span>${item.stock} available</span></li>`).join('')}</ul><p>Book a sample visit to assign blanks to its order.</p><div class="actions">${go('Go to bookings', 'bookings')}</div></section>`;
+  const canEdit = showsSession() && !locked();
+  return `<section class="card"><h3>Pottery stock</h3><p>${showsSession() ? 'Adding a blank to this order reduces available stock.' : 'These blanks were counted when the take-home kit was sold.'}</p>
+  <ul class="rows">${items.map((item, index) => {
+    const available = item.stock - (showsSession() ? state.quantity[index] : 0);
+    const low = available <= 2 ? ` · <span class="notice">${available ? 'Low stock' : 'Out of stock'}</span>` : '';
+    return `<li class="item"><div><strong>${item.name}</strong><div class="caption">${pounds(item.price)} · ${available} available${low}</div></div>
+    ${canEdit ? `<div class="stepper"><button type="button" data-item="${index}" data-delta="-1" aria-label="Remove ${item.name}" ${state.quantity[index] ? '' : 'disabled'}>−</button><span>${state.quantity[index]}</span><button type="button" data-item="${index}" data-delta="1" aria-label="Add ${item.name}" ${available ? '' : 'disabled'}>+</button></div>` : ''}</li>`;
+  }).join('')}</ul>${showsSession() && locked() ? '<p class="caption">The piece list is locked after the order is settled or handed in.</p>' : ''}</section>
+  <aside class="card"><h3>Order ${sample.reference}</h3>${orderItems()}${totals()}<div class="actions">${go('View payments', 'payments')}</div></aside>`;
+}
+
+function paymentsView() {
+  if (!state.source) return `<section class="card"><h3>Payments</h3><p>Book a sample visit to record its deposit and balance.</p><div class="actions">${go('Go to bookings', 'bookings')}</div></section>`;
+  const needsDeposit = showsSession() && !state.payments.length && state.stage < 0;
+  return `<section class="card"><h3>Payments for ${sample.reference}</h3>${totals()}<div class="actions">
+    ${needsDeposit ? `<button class="primary" type="button" id="deposit">Record ${pounds(sample.deposit)} deposit</button>` : ''}
+    ${showsSession() && !needsDeposit && count() && due() && state.stage < 0 ? `<button class="primary" type="button" id="balance">Record ${pounds(due())} balance</button>` : ''}
+    ${showsSession() && !count() ? go('Add pottery from stock', 'stock') : ''}
+    ${count() && !due() ? go('Go to collection', 'collection') : ''}
+    </div><p class="caption sub">Demo payments are recorded here as examples. No payment details are collected.</p></section>
+    <aside class="card"><h3>Payment history</h3>${state.payments.length ? `<ul class="rows">${state.payments.map(payment => `<li class="item"><span>${payment.label}</span><strong>${pounds(payment.amount)}</strong></li>`).join('')}</ul>` : '<p>No payments recorded yet.</p>'}</aside>`;
+}
+
+function collectionView() {
+  if (!state.source) return `<section class="card"><h3>Receive painted pottery</h3><p>Book a sample visit to follow an in-store order, or jump straight to a kit return.</p><div class="actions">${go('Go to bookings', 'bookings')}<button id="kit" type="button">Receive sample take-home kit</button></div></section>`;
+  if (state.stage < 0) return `<section class="card"><h3>Hand over for firing</h3><p>Order ${sample.reference} · ${sample.name}</p>${orderItems()}<div class="actions">
+    ${!count() ? go('Add pottery from stock', 'stock') : due() ? go('Record payment first', 'payments') : '<button class="primary" id="receive" type="button">Receive pieces for firing</button>'}
+    </div></section><aside class="card"><h3>Linked order</h3><p>${bookingLabel()}</p>${totals()}</aside>`;
+  return `<section class="card"><div class="spread"><h3>Collection ${sample.reference}</h3><span class="stamp">${stages[state.stage]}</span></div><p class="caption">${bookingLabel()} · ${unitLabel()}</p>
+    ${state.stage === 0 ? `<ul class="rows">${pieces().map((piece, index) => `<li><label><input type="checkbox" data-piece="${index}" ${state.checked[index] ? 'checked' : ''}>${piece} ${state.quantity[items.findIndex(item => item.name === piece)] > 1 ? `(piece ${index + 1})` : ''}</label></li>`).join('')}</ul>
+      <div class="field"><label for="shelf">Packing shelf</label><select id="shelf"><option value="">Choose a shelf</option>${shelves.map(shelf => `<option ${shelf === state.shelf ? 'selected' : ''}>${shelf}</option>`).join('')}</select></div>
+      <button class="primary" id="ready" type="button" ${ready() ? '' : 'disabled'}>Mark ready</button>` : `<p class="sub">${state.stage === 1 ? 'Packed on shelf ' + state.shelf + '.' : 'All pieces handed over.'}</p>`}
+    </section>
+    <aside class="card"><h3>${state.stage === 1 ? 'Find the parcel at pickup' : 'Customer message'}</h3>
+      ${state.stage === 0 ? '<p>The ready message appears after every piece is checked and the shelf is recorded.</p>' : textPreview()}
+      ${state.stage === 1 ? `<form id="lookup" class="split-note"><label for="reference">Collection reference</label><div class="field"><input id="reference" type="text" placeholder="e.g. C1842" required spellcheck="false" autocomplete="off"><button type="submit">Find parcel</button></div></form>${state.found ? `<p class="sub"><strong>Shelf ${state.shelf}</strong> · ${unitLabel()}</p><button class="primary" id="collect" type="button">Mark collected</button>` : ''}` : ''}
+      ${state.stage > 0 ? `<div class="actions">${go('See customer view', 'customer')}</div>` : ''}</aside>`;
+}
+
+function textPreview() {
+  return `<div class="message"><strong>Simulated text</strong><p>Your pottery is ready at Create It Cheadle. Show reference ${sample.reference} at the counter.</p></div>`;
+}
+
 function customerView() {
-  if (!state.intake) return '<section class="card"><h3>Waiting for your sample order</h3><p>Receive the pieces in Staff view to see their collection status.</p></section>';
-  return `<section class="card"><p class="eyebrow">Your collection status</p><div class="spread sub"><h2>${sample.reference}</h2><span class="stamp">${labels[state.stage]}</span></div><ul class="statebar" aria-label="Order progress">${labels.map((label, index) => `<li ${index === state.stage ? 'aria-current="step"' : ''}>${label}</li>`).join('')}</ul><p>${['Your pottery is with the studio for glazing and firing.','Show this reference at the counter to collect your pottery.','Your pottery has been collected.'][state.stage]}</p><ul class="rows">${sample.pieces.map(piece => `<li>${piece}</li>`).join('')}</ul></section>
-  <aside class="card"><h3>${state.stage === 0 ? 'When will it be ready?' : 'Ready-to-collect message'}</h3>${state.stage === 0 ? '<p>The usual firing estimate is 7–10 days. You’ll get a message once the pieces are packed.</p>' : `<div class="message"><strong>Simulated text</strong><p>${message()}</p></div>`}</aside>`;
+  if (!state.source) return `<section class="card"><h3>Your sample order</h3><p>Book a visit to see what a customer would see.</p><div class="actions">${go('Go to bookings', 'bookings')}</div></section>`;
+  const messages = ['Your pottery is with the studio for glazing and firing.', 'Show this reference at the counter to collect your pottery.', 'Your pottery has been collected.'];
+  return `<section class="card"><div class="spread"><h2>${sample.reference}</h2><span class="stamp">${stages[state.stage] ?? 'Booked'}</span></div><p>${sample.name} · ${bookingLabel()}</p>
+    ${state.stage >= 0 ? `<ul class="statebar" aria-label="Order progress">${stages.map((stage, index) => `<li ${index === state.stage ? 'aria-current="step"' : ''}>${stage}</li>`).join('')}</ul><p>${messages[state.stage]}</p>` : ''}
+    ${orderItems()}${totals()}</section>
+    <aside class="card"><h3>${state.stage < 0 ? 'Your visit' : 'Collection update'}</h3>${state.stage >= 1 ? textPreview() : `<p>${state.stage === 0 ? 'The studio will let you know once your pottery is packed and ready.' : 'Your booking, pottery and payment updates appear under this reference.'}</p>`}</aside>`;
 }
-function render(messageText = '', focusSelector) {
-  demo.innerHTML = `<div class="grid">${state.view === 'staff' ? staffView() : customerView()}</div>`;
+
+const views = { bookings: bookingsView, stock: stockView, payments: paymentsView, collection: collectionView, customer: customerView };
+
+function render(message = '', focusSelector) {
+  demo.innerHTML = `<div class="grid">${views[state.view]()}</div>`;
   document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.view === state.view)));
-  feedback.textContent = messageText;
-  if (focusSelector) document.querySelector(focusSelector)?.focus();
-}
-function updateReady() {
-  demo.querySelector('#ready').disabled = !(state.checked.every(Boolean) && state.shelf);
-}
-demo.addEventListener('change', event => {
-  if (event.target.matches('[data-piece]')) state.checked[Number(event.target.dataset.piece)] = event.target.checked;
-  if (event.target.id === 'shelf') state.shelf = event.target.value;
-  if (state.intake && state.stage === 0) updateReady();
-});
-demo.addEventListener('submit', event => {
-  event.preventDefault();
-  if (event.target.id === 'intake') {
-    state.source = demo.querySelector('#source').value;
-    state.intake = true;
-    render('Sample order C1842 received.', '[data-piece]');
+  document.querySelector('#order-strip').innerHTML = state.source
+    ? `<div class="order-strip"><strong>${sample.reference}</strong><span>${sample.name}</span><span>${bookingLabel()}</span><span>${unitLabel()}</span><span>${pounds(paid())} paid</span></div>` : '';
+  feedback.textContent = message;
+  if (focusSelector) {
+    const target = document.querySelector(focusSelector);
+    if (target && !target.disabled) target.focus();
+    else if (target) target.closest('.stepper')?.querySelector('button:not(:disabled)')?.focus();
   }
-  if (event.target.id === 'lookup') {
-    state.found = demo.querySelector('#reference').value.trim().toUpperCase() === sample.reference;
-    render(state.found ? 'Parcel found on shelf ' + state.shelf + '.' : 'No matching sample order. Try C1842.', state.found ? '#collect' : '#reference');
+}
+
+function receive() {
+  state.stage = 0;
+  state.checked = pieces().map(() => false);
+  render(`Order ${sample.reference} received for firing.`, '[data-piece]');
+}
+
+function changeStock(button) {
+  if (!showsSession() || locked()) return;
+  const index = Number(button.dataset.item);
+  const quantity = state.quantity[index] + Number(button.dataset.delta);
+  if (quantity < 0 || quantity > items[index].stock) return;
+  state.quantity[index] = quantity;
+  render('', `[data-item="${index}"][data-delta="${button.dataset.delta}"]`);
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  const nextView = button.dataset.view || button.dataset.go;
+  if (nextView) {
+    state.view = nextView;
+    render('', `[data-view="${nextView}"]`);
   }
-});
-demo.addEventListener('click', event => {
-  if (event.target.id === 'ready' && state.stage === 0 && state.checked.every(Boolean) && state.shelf) {
+  if (button.hasAttribute('data-item')) changeStock(button);
+  if (button.id === 'reset') {
+    reset();
+    render('Demo reset.', '[data-view="bookings"]');
+  }
+  if (button.id === 'deposit' && showsSession() && !state.payments.length) {
+    state.payments.push({ label: 'Booking deposit', amount: sample.deposit });
+    render('Sample deposit recorded.', count() ? '#balance' : '[data-go="stock"]');
+  }
+  if (button.id === 'balance' && showsSession() && paid() && due() && !locked()) {
+    state.payments.push({ label: 'Balance', amount: due() });
+    render('Sample order paid in full.', '[data-go="collection"]');
+  }
+  if (button.id === 'kit' && !state.source) {
+    state.source = 'Returned take-home kit';
+    state.quantity = [1, 1, 0];
+    state.payments.push({ label: 'Previous kit payment', amount: total() });
+    receive();
+  }
+  if (button.id === 'receive' && state.stage < 0 && count() && !due()) receive();
+  if (button.id === 'ready' && ready()) {
     state.stage = 1;
     render('Order ready. Customer text preview generated.', '#reference');
   }
-  if (event.target.id === 'collect' && state.stage === 1 && state.found) {
+  if (button.id === 'collect' && state.stage === 1 && state.found) {
     state.stage = 2;
-    render('Order C1842 collected.');
+    render(`Order ${sample.reference} collected.`);
   }
 });
-document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => {
-  state.view = button.dataset.view;
-  render();
-}));
-document.querySelector('#reset').addEventListener('click', () => {
-  reset();
-  render('Sample order reset.');
+
+demo.addEventListener('change', event => {
+  if (event.target.matches('[data-piece]')) state.checked[Number(event.target.dataset.piece)] = event.target.checked;
+  if (event.target.id === 'shelf') state.shelf = event.target.value;
+  const readyButton = demo.querySelector('#ready');
+  if (readyButton) readyButton.disabled = !ready();
 });
+
+demo.addEventListener('submit', event => {
+  event.preventDefault();
+  if (event.target.id === 'booking' && !state.source) {
+    const index = Number(demo.querySelector('#session').value);
+    if (!sessions[index] || sessions[index].spaces < sample.guests) return;
+    state.session = index;
+    state.source = 'In-store painting';
+    render(`Booking confirmed under ${sample.reference}.`, '[data-go="stock"]');
+  }
+  if (event.target.id === 'lookup' && state.stage === 1) {
+    state.found = demo.querySelector('#reference').value.trim().toUpperCase() === sample.reference;
+    render(state.found ? 'Parcel found on shelf ' + state.shelf + '.' : 'No matching sample order. Try ' + sample.reference + '.', state.found ? '#collect' : '#reference');
+  }
+});
+
 reset();
 render();
 </script>
