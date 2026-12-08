@@ -3,15 +3,19 @@
 <style>
 :root{color-scheme:light;--paper:#faf6ef;--white:#fffdf8;--ink:#252a22;--muted:#555b50;--pine:#263e35;--mint:#d8e7ce;--clay:#b94a33;--line:#ddd6c9;--peach:#f2d6c2}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b34d37;outline-offset:3px}button{border:1px solid var(--line);border-radius:9px;background:var(--white);color:var(--ink);padding:.65rem .95rem;font-weight:700}button.primary{background:var(--pine);color:white;border-color:var(--pine)}header,.wrap{max-width:1170px;margin:auto;padding-inline:clamp(18px,4vw,52px)}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:20px}.brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:-.04em;font-size:1.2rem}.brand i{width:30px;height:24px;background:var(--clay);border-radius:5px 5px 15px 15px;transform:rotate(-9deg);display:inline-block}.note,.caption{font-size:.875rem;color:var(--muted)}.hero{display:grid;grid-template-columns:1.25fr 1fr;background:var(--pine);color:white;border-radius:22px;overflow:hidden}.copy{padding:clamp(23px,5vw,58px)}.eyebrow{text-transform:uppercase;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--clay)}.hero .eyebrow{color:#f6c5a9}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.04;letter-spacing:-.05em}h1{font-size:clamp(2.8rem,6vw,5rem);margin:.6rem 0 1rem}h2{font-size:clamp(2rem,4vw,3.05rem)}h3{font-size:1.05rem;margin-bottom:.5rem}.hero p:last-child{max-width:38ch;color:#e5ebdf;font-size:1.07rem}.hero-art{background:radial-gradient(ellipse at center,#f6dec8,#e9b89d);display:grid;place-items:center;padding:24px;color:var(--ink);min-height:200px}.ticket{width:min(100%,265px);background:var(--white);box-shadow:0 18px 28px #633d2c30;border-radius:14px;padding:21px;transform:rotate(-5deg)}.ticket-top{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.85rem;font-weight:700}.stamp{background:var(--mint);color:var(--pine);padding:4px 9px;border-radius:999px;white-space:nowrap;font-size:.78rem;font-weight:750}.ticket strong{display:block;font:2.8rem Georgia,serif;letter-spacing:-.06em;margin:13px 0 3px}.ticket small{display:block;color:var(--muted);border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}.demo-title{display:flex;justify-content:space-between;align-items:end;gap:.8rem;flex-wrap:wrap;margin:32px 0 12px}.demo-title p{margin-top:6px}.views{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}.views button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}.card{border:1px solid var(--line);background:var(--white);border-radius:15px;padding:clamp(15px,3vw,26px);min-width:0}.card p+p{margin-top:7px}.spread{display:flex;justify-content:space-between;align-items:start;gap:10px;flex-wrap:wrap}.sub{margin:12px 0}.rows{list-style:none;padding:0;margin:14px 0}.rows li{border-top:1px solid var(--line);padding:9px 0}.rows li:last-child{border-bottom:1px solid var(--line)}label{font-weight:650}label input[type=checkbox]{margin-right:9px;accent-color:var(--pine);width:17px;height:17px;vertical-align:middle}.field{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:13px 0}input[type=text],select{width:100%;max-width:225px;padding:.55rem;border:1px solid #a9a294;border-radius:7px;background:white;color:var(--ink)}.message{border-left:3px solid var(--clay);background:#f8eee4;padding:12px 14px;margin-top:10px;border-radius:0 8px 8px 0}.status{min-height:24px;margin:10px 0;color:var(--pine);font-weight:700}.statebar{display:flex;gap:6px;flex-wrap:wrap;padding:0;list-style:none;margin:14px 0}.statebar li{border:1px solid var(--line);border-radius:20px;padding:4px 9px;font-size:.82rem}.statebar [aria-current=step]{background:var(--mint);border-color:#acc4a1}footer{margin:24px 0 35px;padding-top:13px;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem}[hidden]{display:none!important}@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.hero-art{min-height:150px}.ticket{transform:rotate(-3deg)}header{align-items:flex-start}header .note{text-align:right}.demo-title{margin-top:23px}}
 
-.hero .copy{padding:clamp(22px,4vw,42px)}.hero h1{font-size:clamp(2.65rem,5.1vw,4.3rem)}.hero-art{min-height:145px}.order-strip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-radius:9px;background:#f5eee1}.order-strip strong{color:var(--pine)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:15px}.stepper{display:flex;align-items:center;gap:6px}.stepper button{min-width:44px;min-height:44px;padding:4px 9px;font-size:1.15rem}.rows li.item{display:flex;justify-content:space-between;align-items:center;gap:12px}.summary{margin:12px 0 0}.summary div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line)}.summary dd{margin:0;text-align:right}.summary .total{font-weight:800}.split-note{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.notice{color:#8d3527;font-weight:700}.card h2{margin-bottom:10px}.views{margin-bottom:12px}.feedback{margin:0 0 10px;color:var(--pine);font-weight:700}.feedback:empty{margin:0}@media(max-width:720px){.hero-art{display:none}.views button{padding:.55rem .65rem}.order-strip{font-size:.9rem}}
+.entry-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:19px}.entry-actions button{border-color:#a2b4a6;background:transparent;color:var(--white)}.entry-actions button:first-child{background:var(--mint);color:var(--pine);border-color:var(--mint)}.hero .entry-note{margin-top:11px;color:#e5ebdf;font-size:.875rem}.hero .copy{padding:clamp(22px,4vw,42px)}.hero h1{font-size:clamp(2.65rem,5.1vw,4.3rem)}.hero-art{min-height:145px}.order-strip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-radius:9px;background:#f5eee1}.order-strip strong{color:var(--pine)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:15px}.stepper{display:flex;align-items:center;gap:6px}.stepper button{min-width:44px;min-height:44px;padding:4px 9px;font-size:1.15rem}.rows li.item{display:flex;justify-content:space-between;align-items:center;gap:12px}.summary{margin:12px 0 0}.summary div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line)}.summary dd{margin:0;text-align:right}.summary .total{font-weight:800}.split-note{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.notice{color:#8d3527;font-weight:700}.card h2{margin-bottom:10px}.views{margin-bottom:12px}.feedback{margin:0 0 10px;color:var(--pine);font-weight:700}.feedback:empty{margin:0}@media(max-width:720px){.hero-art{display:none}.views button{padding:.55rem .65rem}.order-strip{font-size:.9rem}}
 </style></head><body>
 <header><span class="brand"><i aria-hidden="true"></i> Pottery Pickup</span><span class="note">Independent concept for Create It Cheadle</span></header>
 <main class="wrap">
 <section class="hero">
-  <div class="copy"><p class="eyebrow">Pottery studio demo</p><h1>From booking<br>to collection.</h1><p>Book a painting session, add pottery from stock and record payment. The same order follows the pieces through firing and pickup.</p></div>
+  <div class="copy"><p class="eyebrow">Pottery studio demo</p><h1>From booking<br>to collection.</h1><p>Book a painting session, add pottery from stock and record payment. The same order follows the pieces through firing and pickup.</p>
+  <div id="start-options"><div class="entry-actions">
+    <button type="button" id="start-in-store" data-go="bookings">In-store painting</button>
+    <button type="button" data-kit>Take-home kit return</button>
+  </div><p class="entry-note">Sample data. Payments and messages are simulated.</p></div></div>
   <div class="hero-art" aria-hidden="true"><div class="ticket"><div class="ticket-top"><span>Sample studio order</span><span class="stamp">One reference</span></div><strong>C1842</strong><span>Booking · Pieces · Payment</span><small>Follow the order through to collection</small></div></div>
 </section>
-<div class="demo-title"><div><h2>Try a sample visit</h2><p class="caption">Fictional data. Payments and messages are simulated.</p></div><button id="reset" type="button">Reset demo</button></div>
+<section id="workspace" aria-label="Sample visit" hidden><div class="demo-title"><div><h2>Try a sample visit</h2><p class="caption">Fictional data. Payments and messages are simulated.</p></div><button id="reset" type="button">Reset demo</button></div>
 <nav class="views" aria-label="Demo view">
   <button type="button" data-view="bookings">Bookings</button>
   <button type="button" data-view="stock">Stock</button>
@@ -19,7 +23,7 @@
   <button type="button" data-view="collection">Collection</button>
   <button type="button" data-view="customer">Customer view</button>
 </nav>
-<div id="order-strip"></div><p class="feedback" id="feedback" role="status"></p><div id="demo"></div>
+<div id="order-strip"></div><p class="feedback" id="feedback" role="status"></p><div id="demo"></div></section>
 <footer>Concept by Nick Thompson · A proposed workflow for Create It Cheadle</footer>
 </main>
 <script>
@@ -42,7 +46,7 @@ const money = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP
 let state;
 
 function reset() {
-  state = { view: 'bookings', session: null, source: '', quantity: items.map(() => 0), payments: [], stage: -1, checked: [], shelf: '', found: false };
+  state = { view: 'start', session: null, source: '', quantity: items.map(() => 0), payments: [], stage: -1, checked: [], shelf: '', found: false };
 }
 
 const pounds = amount => money.format(amount / 100);
@@ -103,7 +107,7 @@ function paymentsView() {
 }
 
 function collectionView() {
-  if (!state.source) return `<section class="card"><h3>Receive painted pottery</h3><p>Book a sample visit to follow an in-store order, or jump straight to a kit return.</p><div class="actions">${go('Go to bookings', 'bookings')}<button id="kit" type="button">Receive sample take-home kit</button></div></section>`;
+  if (!state.source) return `<section class="card"><h3>Receive painted pottery</h3><p>Book a sample visit to follow an in-store order, or jump straight to a kit return.</p><div class="actions">${go('Go to bookings', 'bookings')}<button data-kit type="button">Receive sample take-home kit</button></div></section>`;
   if (state.stage < 0) return `<section class="card"><h3>Hand over for firing</h3><p>Order ${sample.reference} · ${sample.name}</p>${orderItems()}<div class="actions">
     ${!count() ? go('Add pottery from stock', 'stock') : due() ? go('Record payment first', 'payments') : '<button class="primary" id="receive" type="button">Receive pieces for firing</button>'}
     </div></section><aside class="card"><h3>Linked order</h3><p>${bookingLabel()}</p>${totals()}</aside>`;
@@ -134,7 +138,10 @@ function customerView() {
 const views = { bookings: bookingsView, stock: stockView, payments: paymentsView, collection: collectionView, customer: customerView };
 
 function render(message = '', focusSelector) {
-  demo.innerHTML = `<div class="grid">${views[state.view]()}</div>`;
+  const atStart = state.view === 'start';
+  document.querySelector('#start-options').hidden = !atStart;
+  document.querySelector('#workspace').hidden = atStart;
+  demo.innerHTML = atStart ? '' : `<div class="grid">${views[state.view]()}</div>`;
   document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.view === state.view)));
   document.querySelector('#order-strip').innerHTML = state.source
     ? `<div class="order-strip"><strong>${sample.reference}</strong><span>${sample.name}</span><span>${bookingLabel()}</span><span>${unitLabel()}</span><span>${pounds(paid())} paid</span></div>` : '';
@@ -172,7 +179,7 @@ document.addEventListener('click', event => {
   if (button.hasAttribute('data-item')) changeStock(button);
   if (button.id === 'reset') {
     reset();
-    render('Demo reset.', '[data-view="bookings"]');
+    render('', '#start-in-store');
   }
   if (button.id === 'deposit' && showsSession() && !state.payments.length) {
     state.payments.push({ label: 'Booking deposit', amount: sample.deposit });
@@ -182,7 +189,8 @@ document.addEventListener('click', event => {
     state.payments.push({ label: 'Balance', amount: due() });
     render('Sample order paid in full.', '[data-go="collection"]');
   }
-  if (button.id === 'kit' && !state.source) {
+  if (button.hasAttribute('data-kit') && !state.source) {
+    state.view = 'collection';
     state.source = 'Returned take-home kit';
     state.quantity = [1, 1, 0];
     state.payments.push({ label: 'Previous kit payment', amount: total() });
